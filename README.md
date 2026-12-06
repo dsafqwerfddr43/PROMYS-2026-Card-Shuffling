@@ -1,1 +1,1 @@
-# Shuffling-Cards-PROMYS-Exploration-Lab-
+This the repository for PROMYS expo lab, shuffling cards> 
